@@ -127,24 +127,15 @@ h1, h2, h3 { text-wrap: balance; }
 .gold h2 { margin: 0; font: 400 clamp(38px, 5.4vw, 80px)/.92 var(--display); text-transform: uppercase; }
 .gold h2 em { font: italic 400 .62em/1 var(--ital); text-transform: none; color: var(--acc); }
 .gold .top p { margin: 0; font: 400 19px/1.45 var(--serif); }
-.cal-scroll { overflow-x: auto; padding-bottom: 8px; }
-.cal { min-width: 860px; display: grid; gap: 10px; }
-.cal .m, .cal .d, .cal .ph { display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); gap: 6px; }
+.cal { display: grid; gap: 10px; }
 .cal .m span { font: 500 11px/1 var(--ui); letter-spacing: .2em; text-transform: uppercase; color: var(--soft); }
-.cal .m .dec { grid-column: span 7; } .cal .m .jan { grid-column: span 8; }
+.cal .d { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; }
 .cal .d div { border: 1px solid var(--line); background: var(--paper); padding: 12px 4px 14px; text-align: center; display: grid; gap: 6px; }
 .cal .d small { font: 500 10px/1 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--soft); }
-.cal .d b { font: 400 32px/1 var(--display); font-variant-numeric: tabular-nums; }
-.cal .d .p { background: var(--acc); border-color: var(--acc); color: var(--on-dark); }
-.cal .d .p small { color: var(--on-dark-dim); }
-.cal .d .s { background: transparent; border-style: dashed; }
-.cal .d .w { grid-column: span 5; }
-.cal .d .g b { color: var(--acc); }
-.cal .ph div { padding-top: 10px; border-top: 2px solid var(--ink); font: 400 13px/1.4 var(--mono); }
-.cal .ph div b { display: block; font: 500 11px/1.4 var(--ui); letter-spacing: .16em; text-transform: uppercase; }
-.cal .ph .a { grid-column: span 2; border-color: var(--acc); }
-.cal .ph .b { grid-column: span 5; border-top-style: dashed; border-color: var(--soft); }
-.cal .ph .c { grid-column: span 8; border-color: var(--acc); }
+.cal .d b { font: 400 32px/1 var(--display); font-variant-numeric: tabular-nums; color: var(--acc); }
+.cal .ph { padding-top: 10px; border-top: 2px solid var(--acc); font: 400 13px/1.4 var(--mono); }
+.cal .ph b { display: block; font: 500 11px/1.4 var(--ui); letter-spacing: .16em; text-transform: uppercase; }
+@media (max-width: 640px) { .cal .d { grid-template-columns: repeat(6, minmax(0, 1fr)); } .cal .d b { font-size: 28px; } }
 .why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 40px); margin-top: clamp(36px, 5vw, 60px); border-top: 1px solid var(--line); padding-top: 26px; }
 .why h3 { margin: 0 0 8px; font: 400 26px/1 var(--display); text-transform: uppercase; }
 .why p { margin: 0; font: 400 14px/1.6 var(--mono); color: #2E2924; }
@@ -325,22 +316,12 @@ footer a:hover { color: var(--acc); }
   <div class="wrap sec">
     <div class="top">
       <h2>первая неделя января — <em>золотая</em> неделя контента</h2>
-      <p>Время, когда можно набрать максимальное количество подписчиков. Пока все отдыхают, ты готовишься: <span style="white-space:nowrap">18–19 декабря</span> практикум, до 31-го выполняешь задания к практикуму, а с 1 января выходишь в ленту.</p>
+      <p>Время, когда можно набрать максимальное количество подписчиков. И чтобы быть готовой к этой неделе, знать, что тебе снимать, нужно понять, о чём ты и как ты ведёшь блог и по какой структуре ты пишешь сценарии.</p>
     </div>
-    <div class="cal-scroll" role="group" aria-label="Календарь: практикум 18–19 декабря, задания 20–31 декабря, золотая неделя 1–8 января">
-      <div class="cal">
-        <div class="m"><span class="dec">декабрь</span><span class="jan">январь</span></div>
-        <div class="d">
-          <div class="p"><small>пт</small><b>18</b></div><div class="p"><small>сб</small><b>19</b></div>
-          <div class="s w"><small>вс — чт</small><b>20 — 31</b></div>
-          <div class="g"><small>пт</small><b>1</b></div><div class="g"><small>сб</small><b>2</b></div><div class="g"><small>вс</small><b>3</b></div><div class="g"><small>пн</small><b>4</b></div><div class="g"><small>вт</small><b>5</b></div><div class="g"><small>ср</small><b>6</b></div><div class="g"><small>чт</small><b>7</b></div><div class="g"><small>пт</small><b>8</b></div>
-        </div>
-        <div class="ph">
-          <div class="a"><b>практикум</b>смыслы и рилсы</div>
-          <div class="b"><b>задания</b>выполняешь задания к практикуму</div>
-          <div class="c"><b>золотая неделя</b>выкладываешь и собираешь своих подписчиков</div>
-        </div>
-      </div>
+    <div class="cal" role="group" aria-label="Календарь: неделя контента 4–15 января">
+      <div class="m"><span>январь</span></div>
+      <div class="d"><div><small>пн</small><b>4</b></div><div><small>вт</small><b>5</b></div><div><small>ср</small><b>6</b></div><div><small>чт</small><b>7</b></div><div><small>пт</small><b>8</b></div><div><small>сб</small><b>9</b></div><div><small>вс</small><b>10</b></div><div><small>пн</small><b>11</b></div><div><small>вт</small><b>12</b></div><div><small>ср</small><b>13</b></div><div><small>чт</small><b>14</b></div><div><small>пт</small><b>15</b></div></div>
+      <div class="ph"><b>неделя контента · 4–15 января</b>выкладываешь и собираешь своих подписчиков</div>
     </div>
     <div class="why">
       <div><h3>все дома</h3><p>Новогодние каникулы: у людей есть время листать ленту, досматривать рилсы и подписываться на новых людей.</p></div>
