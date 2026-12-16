@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тренды 2027 по WGSN — Надежда Моргун</title>
+<meta name="description" content="WGSN опубликовал главные тренды 2027 года и впервые оценил каждый по шкале от 0 до 100. Разбираю пять трендов и цвет года — с примерами для бизнеса и личного бренда.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Тренды 2027 по WGSN — разбор Надежды Моргун">
+<meta property="og:description" content="Пять трендов и цвет года, с примерами брендов и тем, что с этим делать бизнесу и личному бренду.">
+<meta property="og:url" content="https://morgundze.github.io/trends-2027/">
+<meta property="og:image" content="https://morgundze.github.io/trends-2027/img/wgsn-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../blog/img/icon.png">
+<link rel="stylesheet" href="../blog/fonts/fonts.css">
+<style>
+html, body { margin: 0; }
+img, video { max-width: 100%; }
+[hidden] { display: none !important; }
+/* стиль статьи «как я веду блог»: серый фон, чёрные полосы, розовый акцент */
+:root {
+  color-scheme: light;
+  --grey: #ECEAE7;
+  --card: #F7F6F4;
+  --ink: #141314;
+  --soft: #6E6964;
+  --line: #CFCAC4;
+  --black: #0E0D0F;
+  --on-black: #F2F0ED;
+  --on-black-soft: #9C968F;
+  --pink: #E8368F;
+  --f-display: 'Oranienbaum', 'Didot', 'Bodoni 72', Georgia, serif;
+  --f-italic: 'Playfair Display', Georgia, serif;
+  --f-body: 'PT Serif', Georgia, serif;
+  --f-mono: 'PT Mono', 'Courier New', monospace;
+}
+* { box-sizing: border-box; }
+body { background: var(--grey); color: var(--ink); font-family: var(--f-body); font-size: 18px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.col { max-width: 680px; margin: 0 auto; }
+.wide { max-width: 1060px; margin: 0 auto; }
+p { margin: 0; }
+a { color: inherit; }
+.text { display: grid; gap: 1.05em; }
+.mono { font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soft); line-height: 1.5; }
+.src { font-family: var(--f-mono); font-size: 0.68rem; letter-spacing: 0.03em; color: var(--soft); line-height: 1.5; }
+.src a { color: inherit; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; letter-spacing: 0.005em; line-height: 0.98; margin: 0; text-wrap: balance; }
+h1 i, h2 i, h3 i, .it { font-family: var(--f-italic); font-style: italic; text-transform: none; font-weight: 500; letter-spacing: 0; color: var(--pink); }
+h2 { font-size: clamp(2.3rem, 7vw, 4.2rem); }
+h3 { font-size: clamp(1.35rem, 3vw, 1.7rem); line-height: 1.05; }
+
+/* обложка */
+.cover { position: relative; min-height: 100svh; display: grid; align-items: end; background: var(--black); color: #fff; overflow: hidden; }
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(14,13,15,.05) 0%, rgba(14,13,15,.15) 35%, rgba(14,13,15,.7) 66%, rgba(14,13,15,.96) 100%); }
+.cover-text { position: relative; z-index: 1; text-align: center; display: grid; gap: 14px; justify-items: center; padding-block: 0 calc(clamp(32px, 7vh, 72px) + env(safe-area-inset-bottom, 0px)); }
+.cover .mono { color: rgba(255,255,255,.78); }
+.cover h1 { font-size: clamp(3.4rem, 12vw, 8rem); line-height: 0.9; color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.45); }
+.cover h1 i { color: var(--pink); }
+.cover .sub { max-width: 36ch; font-size: clamp(1rem, 2vw, 1.15rem); line-height: 1.45; color: rgba(255,255,255,.92); text-shadow: 0 2px 18px rgba(0,0,0,.45); }
+.start { margin-top: 6px; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.55); padding: 11px 22px; border-radius: 999px; font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.start:hover, .start:focus-visible { background: #fff; color: var(--black); outline: none; }
+.credit { position: absolute; z-index: 1; right: 12px; top: 12px; font-family: var(--f-mono); font-size: 0.6rem; color: rgba(255,255,255,.7); letter-spacing: 0.05em; }
+
+/* вступление и оглавление с оценками */
+.intro { padding-block: clamp(60px, 10vw, 110px) clamp(40px, 7vw, 80px); }
+.board { display: grid; gap: 0; margin-top: 8px; }
+.board a { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; text-decoration: none; color: inherit; border-top: 1px solid var(--line); padding-block: 12px; }
+.board a:last-child { border-bottom: 1px solid var(--line); }
+.board b { font-family: var(--f-display); font-weight: 400; color: var(--pink); font-size: 2.2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.board .t { display: grid; gap: 6px; }
+.board .t span:first-child { font-family: var(--f-display); text-transform: uppercase; font-size: 1.25rem; line-height: 1.1; }
+.board .bar { height: 4px; background: var(--line); position: relative; }
+.board .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ink); }
+.board a:hover .t span:first-child, .board a:focus-visible .t span:first-child { color: var(--pink); }
+.board a:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+.scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 8px; }
+.scale div { border-top: 2px solid var(--ink); padding-top: 10px; display: grid; gap: 4px; align-content: start; }
+.scale div:first-child { border-top-color: var(--pink); }
+.scale b { font-family: var(--f-display); font-weight: 400; font-size: 1.5rem; line-height: 1; }
+.scale span { font-size: 0.84rem; line-height: 1.35; color: var(--soft); }
+
+/* тренд */
+.trend { padding-block: clamp(60px, 9vw, 100px); border-top: 1px solid var(--line); }
+.trend-head { display: grid; gap: 12px; margin-bottom: clamp(24px, 4vw, 36px); }
+.trend-no { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.trend-no b { font-family: var(--f-display); font-weight: 400; font-size: clamp(4rem, 11vw, 6.4rem); line-height: 0.8; color: var(--pink); }
+.trend-no small { font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soft); }
+.trend-head .ru { font-family: var(--f-italic); font-style: italic; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: var(--pink); line-height: 1.1; }
+.label { font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink); margin-top: 10px; }
+.quote { background: var(--card); border-left: 3px solid var(--pink); padding: 18px 20px; display: grid; gap: 8px; }
+.quote p:first-child { font-family: var(--f-italic); font-style: italic; font-size: 1.12rem; line-height: 1.5; }
+.pull { font-family: var(--f-display); text-transform: uppercase; font-size: clamp(1.6rem, 4.4vw, 2.5rem); line-height: 1.04; text-wrap: balance; padding-block: 8px; }
+.pull .it { color: var(--pink); }
+
+/* ролики брендов: на компьютере три в ряд, на телефоне — лента */
+.reels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-block: 6px; }
+.reel { margin: 0; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.reel video, .reel img { width: 100%; aspect-ratio: 9/16; object-fit: cover; display: block; background: var(--black); }
+.reel figcaption { font-size: 0.82rem; line-height: 1.4; color: var(--soft); }
+.reel figcaption b { display: block; font-family: var(--f-display); font-weight: 400; font-size: 1.5rem; line-height: 1; color: var(--ink); }
+.reel figcaption a { font-family: var(--f-mono); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pink); text-decoration: none; }
+.brand { display: grid; gap: 12px; padding-top: 18px; border-top: 1px solid var(--line); margin-top: 8px; }
+.brand h3 i { font-size: 0.9em; }
+
+/* мои рилсы — на чёрном */
+.mine { background: var(--black); color: var(--on-black); padding: clamp(22px, 4vw, 34px); display: grid; gap: 18px; margin-block: 12px; }
+.mine .mono { color: var(--on-black-soft); }
+.mine h3 { color: #fff; }
+.mine-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.mine figure { margin: 0; display: grid; gap: 10px; align-content: start; }
+.mine video { width: 100%; aspect-ratio: 9/16; object-fit: cover; display: block; background: #000; }
+.mine figcaption { display: grid; gap: 6px; }
+.mine figcaption .d { font-family: var(--f-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pink); }
+.mine figcaption p { font-family: var(--f-italic); font-style: italic; font-size: 1rem; line-height: 1.45; color: #fff; }
+.mine figcaption a { font-family: var(--f-mono); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--on-black-soft); }
+
+/* фото примеров */
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-block: 6px; }
+.gallery figure { margin: 0; display: grid; gap: 6px; align-content: start; }
+.gallery img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.gallery figcaption { font-size: 0.86rem; line-height: 1.45; color: var(--ink); }
+.gallery figcaption b { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 1.1rem; display: block; line-height: 1.1; margin-bottom: 2px; }
+.gallery figcaption .src { display: block; margin-top: 2px; }
+.gallery.four img { aspect-ratio: 3/2; }
+.photo { margin: 6px 0; display: grid; gap: 6px; }
+.photo img { width: 100%; display: block; }
+
+/* цифры */
+.nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-block: 6px; }
+.nums div { border-top: 1px solid var(--ink); padding-top: 10px; display: grid; gap: 4px; align-content: start; }
+.nums b { font-family: var(--f-display); font-weight: 400; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.nums b.p { color: var(--pink); }
+.nums span { font-size: 0.86rem; line-height: 1.35; color: var(--soft); }
+
+/* что это значит */
+.means { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.means div { background: #fff; padding: 18px 20px; display: grid; gap: 8px; align-content: start; box-shadow: 0 22px 40px -30px rgba(14,13,15,.45); }
+.means div:last-child { background: var(--black); color: var(--on-black); }
+.means .mono { color: var(--pink); }
+.means p { font-size: 1rem; line-height: 1.55; }
+
+/* цвет года */
+.swatches { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-block: 6px; }
+.swatches figure { margin: 0; display: grid; gap: 6px; }
+.swatches img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.swatches figcaption { font-size: 0.86rem; color: var(--soft); }
+
+/* итог и практикум */
+.black { background: var(--black); color: var(--on-black); padding-block: clamp(64px, 10vw, 110px); }
+.black .mono { color: var(--on-black-soft); }
+.black h2 { color: #fff; }
+.black .text p { color: var(--on-black); }
+.formula { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-block: 8px; }
+.formula span { border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 8px 16px; font-family: var(--f-display); text-transform: uppercase; font-size: 1.05rem; color: #fff; }
+.formula span.hot { background: var(--pink); border-color: var(--pink); }
+.formula em { color: var(--pink); font-style: normal; font-family: var(--f-display); font-size: 1.4rem; }
+.cta { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 10px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; background: var(--pink); color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.sources { padding-block: clamp(40px, 6vw, 64px); }
+.sources ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.sources li { font-family: var(--f-mono); font-size: 0.7rem; line-height: 1.5; color: var(--soft); }
+.sources a { color: var(--ink); }
+footer { background: var(--black); color: var(--on-black-soft); padding-block: 22px calc(30px + env(safe-area-inset-bottom, 0px)); }
+footer p { font-size: 0.86rem; }
+
+@media (max-width: 700px) {
+  body { font-size: 17px; }
+  .scale { grid-template-columns: 1fr 1fr; }
+  .reels { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-right: -16px; padding-right: 16px; }
+  .reels .reel { flex: 0 0 62%; scroll-snap-align: start; }
+  .mine-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .mine figcaption p { font-size: 0.9rem; }
+  .gallery { grid-template-columns: 1fr; }
+  .nums { grid-template-columns: 1fr 1fr; }
+  .means { grid-template-columns: 1fr; }
+  .swatches { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="cover">
+  <img src="img/wgsn-cover.jpg" alt="Коллаж WGSN к отчёту Top Trends 2027">
+  <span class="credit">иллюстрация: WGSN</span>
+  <div class="cover-text wrap">
+    <p class="mono">разбор отчёта · Надежда Моргун · @morgundze</p>
+    <h1>тренды <i>2027</i></h1>
+    <p class="sub">WGSN впервые оценил каждый тренд по шкале от 0 до 100. разбираю пять трендов и цвет года — с примерами для бизнеса и личного бренда</p>
+    <a class="start" href="#intro">читать · 9 минут ↓</a>
+  </div>
+</header>
+
+<main>
+  <section class="intro wrap" id="intro">
+    <div class="col text">
+      <p>кто не в курсе, WGSN — одно из главных прогнозных агентств в мире. на их прогнозы смотрят бренды, когда решают, какие продукты, коллекции и кампании выпускать через год-два. у них больше 250 футуристов, и, по их же словам, прогнозы сбываются на 93%.</p>
+      <p>15 декабря они выпустили главные тренды 2027 года. и в этот раз впервые поставили каждому тренду оценку — WGSN score: насколько сильно он повлияет на людей и как долго продержится.</p>
+      <p>я разобрала все пять трендов и цвет года, собрала примеры брендов, у которых это уже работает, и что с этим делать бизнесу и личному бренду.</p>
+
+      <nav class="board" aria-label="тренды и их оценки">
+        <a href="#t1"><b>95</b><span class="t"><span>sensory maximalism</span><span class="bar"><i style="width:95%"></i></span></span></a>
+        <a href="#t2"><b>87</b><span class="t"><span>everywear</span><span class="bar"><i style="width:87%"></i></span></span></a>
+        <a href="#t3"><b>77</b><span class="t"><span>lifestyle dipping</span><span class="bar"><i style="width:77%"></i></span></span></a>
+        <a href="#t4"><b>71</b><span class="t"><span>minning</span><span class="bar"><i style="width:71%"></i></span></span></a>
+        <a href="#t5"><b>71</b><span class="t"><span>nocturnal living</span><span class="bar"><i style="width:71%"></i></span></span></a>
+        <a href="#t6"><b style="font-size:1.4rem">цвет</b><span class="t"><span>luminous blue</span></span></a>
+      </nav>
+
+      <p class="label">как читать оценки</p>
+      <div class="scale">
+        <div><b>90–100</b><span>надолго, закладывают в основу стратегии</span></div>
+        <div><b>80–89</b><span>в приоритет — и сразу думать, чем вы отличаетесь</span></div>
+        <div><b>70–79</b><span>сильный и устойчивый, встраивайте в то, что уже делаете</span></div>
+        <div><b>60–69</b><span>точечно, без спешки</span></div>
+        <div><b>30–59</b><span>ниша, просто наблюдаем</span></div>
+      </div>
+      <p class="src">всё, что ниже 30, WGSN вообще не публикует</p>
+    </div>
+  </section>
+
+  <!-- 1 -->
+  <section class="trend wrap" id="t1">
+    <div class="col">
+      <div class="trend-head">
+        <div class="trend-no"><b>01</b><small>WGSN score · 95 из 100</small></div>
+        <h2>sensory maximalism</h2>
+        <p class="ru">эпоха ощущений</p>
+      </div>
+      <div class="text">
+        <p>самый сильный тренд года — 95 из 100.</p>
+        <p>люди упрощают свою жизнь, но им всё равно не хватает ярких ощущений. поэтому выигрывают неожиданные текстуры, звук, цвет и вкус, который удивляет. в отчёте прямо сказано: физическое ощущение от продукта сейчас важнее, чем когда-либо.</p>
+        <p>Кассандра Наполи, глава прогнозов WGSN, объясняет это так: после пандемии у людей сенсорный голод, молодые хотят трогать и чувствовать. её примеры — макияж со вкусом или запахом и магазины со своим фирменным ароматом и цветом.</p>
+        <p>и лучше всего это видно на стыке еды и красоты.</p>
+
+        <div class="brand">
+          <h3>Laneige <i>— меню для губ</i></h3>
+          <p>корейский бренд сделал из бальзамов для губ настоящее меню. в линейке Lip Glowy Balm 11 вкусов: ваниль, манго, персиковый холодный чай, мармеладные мишки, черника. рилс, где их просто выкладывают в ряд, набрал 7,9 млн просмотров.</p>
+          <p>осенью ночная маска для губ вышла со вкусом имбирного пряника — и её взбивают венчиком, как крем. а в декабре — «печенье с молоком».</p>
+        </div>
+        <div class="reels">
+          <figure class="reel">
+            <video src="img/video/laneige-flavors.mp4" poster="img/video/laneige-flavors.jpg" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption><b>7,9 млн</b>11 вкусов Lip Glowy Balm · <a href="https://www.instagram.com/reel/DemNWEaR9w9/" target="_blank" rel="noopener">рилс →</a></figcaption>
+          </figure>
+          <figure class="reel">
+            <video src="img/video/laneige-gingerbread.mp4" poster="img/video/laneige-gingerbread.jpg" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption><b>5,3 млн</b>маска со вкусом пряника · <a href="https://www.instagram.com/reel/DeXcDkAyho5/" target="_blank" rel="noopener">рилс →</a></figcaption>
+          </figure>
+          <figure class="reel">
+            <video src="img/video/laneige-cookies.mp4" poster="img/video/laneige-cookies.jpg" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption><b>1,4 млн</b>cookies &amp; milk · <a href="https://www.instagram.com/reel/Dgp7DOfOp9P/" target="_blank" rel="noopener">рилс →</a></figcaption>
+          </figure>
+        </div>
+
+        <div class="brand">
+          <h3>Gisou <i>— всё вокруг мёда</i></h3>
+          <p>бренд Негин Мирсалехи строит всё вокруг мёда. маску для губ они называют «медовой глазурью» и на её первый день рождения поставили банку прямо на торт со свечой. продукты в их рилсах разложены как десерты на тарелке: «one scoop of everything, please».</p>
+          <p>а в декабре в нью-йоркском Сохо вместе с Sephora открыли Gisou Gloss Shop — пространство с салоном, куда идут за ощущениями, а не только за покупкой. на Парижской неделе моды для них уже второй раз делал десерты кондитер Седрик Гроле — в оттенках новых масел для губ.</p>
+        </div>
+        <div class="reels">
+          <figure class="reel">
+            <video src="img/video/gisou-cake.mp4" poster="img/video/gisou-cake.jpg" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption><b>190 тыс.</b>маске для губ — год · <a href="https://www.instagram.com/reel/Df2uQPFBdSt/" target="_blank" rel="noopener">рилс →</a></figcaption>
+          </figure>
+          <figure class="reel">
+            <video src="img/video/gisou-scoop.mp4" poster="img/video/gisou-scoop.jpg" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption><b>800 тыс.</b>«one scoop of everything» · <a href="https://www.instagram.com/reel/Df-hNqOh_Gf/" target="_blank" rel="noopener">рилс →</a></figcaption>
+          </figure>
+          <figure class="reel">
+            <video src="img/video/gisou-shop.mp4" poster="img/video/gisou-shop.jpg" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption><b>1,35 млн</b>Gloss Shop в Нью-Йорке · <a href="https://www.instagram.com/reel/DgfmbR6vSRk/" target="_blank" rel="noopener">рилс →</a></figcaption>
+          </figure>
+        </div>
+
+        <div class="mine">
+          <p class="mono">об этом я говорила ещё в июне</p>
+          <h3>еда в маркетинге — это <i>не про картинку</i></h3>
+          <div class="mine-grid">
+            <figure>
+              <video src="img/video/my-veggies.mp4" poster="img/video/my-veggies.jpg" controls playsinline preload="none"></video>
+              <figcaption>
+                <span class="d">мой рилс · 16 июня</span>
+                <p>«три бренда подряд делают кампейны с овощами… это называется сенсорный маркетинг, он основан на чувствах, вкусах, эмоциях и воспоминаниях»</p>
+                <a href="https://www.instagram.com/reel/DZpV3-IO53L/" target="_blank" rel="noopener">смотреть в instagram →</a>
+              </figcaption>
+            </figure>
+            <figure>
+              <video src="img/video/my-food.mp4" poster="img/video/my-food.jpg" controls playsinline preload="none"></video>
+              <figcaption>
+                <span class="d">мой рилс · 30 июня</span>
+                <p>«а вы заметили, что бренды начали массово сходить с ума по еде? … на помощь приходят сенсорный маркетинг, запах и ощущения»</p>
+                <a href="https://www.instagram.com/reel/DaM8mnlxlIu/" target="_blank" rel="noopener">смотреть в instagram →</a>
+              </figcaption>
+            </figure>
+          </div>
+          <p>а теперь WGSN ставит этому 95 из 100 — самую высокую оценку в отчёте.</p>
+        </div>
+
+        <p>и примеров становится только больше:</p>
+        <div class="gallery four">
+          <figure>
+            <img src="img/tower28-jello.jpg" alt="Блески Tower 28 × Jell-O" loading="lazy">
+            <figcaption><b>Tower 28 × Jell-O</b>блески и бальзамы со вкусами желе и пудингов, в Sephora. вкусы выбрали по самым продаваемым у Jell-O<span class="src">фото: NewBeauty</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/elf-pickles.jpg" alt="Бальзамы для губ e.l.f. в банках как маринованные огурцы" loading="lazy">
+            <figcaption><b>e.l.f.</b>бальзам для губ в эстетике маринованных огурцов. первую партию раскупили за 8 минут, в августе вернули в трёх вкусах<span class="src">фото: Personal Care Insights</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/snif-levain.jpg" alt="Свеча Snif с запахом печенья Levain" loading="lazy">
+            <figcaption><b>Snif × Levain</b>свеча с запахом знаменитого печенья нью-йоркской пекарни. а OSEA испекли с Sweet Laurel торт под запах своего масла для тела<span class="src">фото: Glossy</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/nudake-tea.jpg" alt="Чаи Nudake" loading="lazy" style="object-position:center 30%">
+            <figcaption><b>Nudake</b>десертное кафе той же компании, что и Gentle Monster, — шесть ароматизированных чаёв<span class="src">фото: PAP Magazine</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="means">
+          <div><p class="mono">для бизнеса</p><p>продукт должен ощущаться. упаковка, которую приятно трогать, запах в пространстве, звук, вкус, цвет. то, что нельзя пролистать.</p></div>
+          <div><p class="mono">для личного бренда</p><p>в контенте это фактура — звук, руки, текстуры, крупные планы, живые цвета. рилс, который хочется не только посмотреть, но и почувствовать. и в продукте то же самое: встреча вживую, бокс, подарок, который можно взять в руки.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="trend wrap" id="t2">
+    <div class="col">
+      <div class="trend-head">
+        <div class="trend-no"><b>02</b><small>WGSN score · 87 из 100</small></div>
+        <h2>everywear</h2>
+        <p class="ru">вещи на все случаи</p>
+      </div>
+      <div class="text">
+        <p>эпоха вещей на один выход заканчивается. люди хотят то, что работает на разные случаи и служит долго. не новизна, а универсальность и вещи, в которые стоит вложиться.</p>
+        <p>и цифры это подтверждают:</p>
+        <div class="nums">
+          <div><b>60%</b><span>американцев собираются покупать дешевле · State of Fashion 2027</span></div>
+          <div><b>⅓</b><span>покупателей называют мастерство одной из главных причин покупки</span></div>
+          <div><b class="p">+93%</b><span>спрос на архивные сумки · Lyst, итоги 2026</span></div>
+          <div><b class="p">+136%</b><span>запросы «handmade» · Lyst</span></div>
+          <div><b class="p">+34%</b><span>продажи люкса по полной цене · Lyst</span></div>
+        </div>
+        <div class="gallery">
+          <figure><img src="img/lyst-year.jpg" alt="Стритстайл" loading="lazy" style="object-position:center 25%"><figcaption><span class="src">фото: FashionUnited, к итогам года Lyst</span></figcaption></figure>
+          <figure><img src="img/sof-2027.jpg" alt="Показ" loading="lazy" style="object-position:center 20%"><figcaption><span class="src">фото: FashionUnited, к State of Fashion 2027</span></figcaption></figure>
+        </div>
+        <p class="pull">люди не перестали тратить. они перестали тратить <span class="it">на то, что наденут один раз</span></p>
+        <p>это то, о чём я пишу с июня: аудитория прощает дорого, но не прощает «дорого ни за что».</p>
+        <div class="means">
+          <div><p class="mono">для бизнеса</p><p>объясняйте, сколько и как долго будет работать ваш продукт. пять способов носить одну вещь, цена одного выхода, сервис, ремонт, гарантия.</p></div>
+          <div><p class="mono">для личного бренда</p><p>один сильный продукт, который решает задачу надолго, а не десять разовых. а в контенте — вечные темы и рубрики, которые работают месяцами, а не только инфоповод на один день.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="trend wrap" id="t3">
+    <div class="col">
+      <div class="trend-head">
+        <div class="trend-no"><b>03</b><small>WGSN score · 77 из 100</small></div>
+        <h2>lifestyle dipping</h2>
+        <p class="ru">примерять разные жизни</p>
+      </div>
+      <div class="text">
+        <p>люди больше не держатся за один образ. сегодня clean girl, завтра coastal grandmother, послезавтра quiet luxury. они переходят между стилями и ролями, и никто не обязан выбирать одну идентичность навсегда.</p>
+        <div class="quote"><p>«это уже не та монокультура, которая была, когда мы были молодыми»</p><p class="src">Кассандра Наполи, WGSN — о зумерах</p></div>
+        <p>и это видно по цифрам. в итогах 2026 года Lyst пишет: запросы по названиям брендов упали, а по эстетикам растут. люди ищут не бренд, а настроение. Lyst формулирует так: бренд должен находиться по ощущению, а не по имени (findable by feeling).</p>
+        <div class="nums">
+          <div><b>−3%</b><span>запросы по названиям брендов</span></div>
+          <div><b class="p">+66%</b><span>«minimalist scandi»</span></div>
+          <div><b class="p">+41%</b><span>Y2K</span></div>
+        </div>
+        <p>в Pinterest Predicts 2027 то же самое: 21 тренд, и почти каждый — отдельная эстетика: Cyber Grime, Pixiedusted, Moss Boss, Plaidstruck. а в Google в этом году среди главных интернет-трендов — «максинги»: sleep maxxing, jester maxxing.</p>
+        <div class="gallery four">
+          <figure><img src="img/pinterest-4.jpg" alt="Pinterest Predicts 2027" loading="lazy"><figcaption><span class="src">Pinterest Predicts 2027 · фото: WWD</span></figcaption></figure>
+          <figure><img src="img/pinterest-2.jpg" alt="Pinterest Predicts 2027" loading="lazy"><figcaption><span class="src">фото: Buro 24/7</span></figcaption></figure>
+          <figure><img src="img/pinterest-1.jpg" alt="Pinterest Predicts 2027" loading="lazy"><figcaption><span class="src">фото: BeautyMatter</span></figcaption></figure>
+          <figure><img src="img/pinterest-3.jpg" alt="Pinterest Predicts 2027" loading="lazy"><figcaption><span class="src">фото: FashionUnited</span></figcaption></figure>
+        </div>
+        <div class="means">
+          <div><p class="mono">для бизнеса</p><p>продукт, который легко вписать в разные образы. модульность, капсулы, наборы, лимитки под разные настроения. и говорить с аудиторией на языке эстетик, а не только характеристик.</p></div>
+          <div><p class="mono">для личного бренда</p><p>показывать разные стороны себя можно и нужно — работа, путешествия, мода, дом, хобби. но красная нить должна оставаться одна. меняется картинка, а смысл — нет. поэтому я всегда начинаю со смыслов.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="trend wrap" id="t4">
+    <div class="col">
+      <div class="trend-head">
+        <div class="trend-no"><b>04</b><small>WGSN score · 71 из 100</small></div>
+        <h2>minning</h2>
+        <p class="ru">хватит оптимизировать</p>
+      </div>
+      <div class="text">
+        <p>по сути это противоположность «максингу». люди устали оптимизировать каждую часть жизни: sleepmaxxing, looksmaxxing, proteinmaxxing. в отчёте есть точная фраза: даже отдых стал чем-то, что нужно оптимизировать.</p>
+        <p>minning — это разрешение получать удовольствие и не превращать его в достижение.</p>
+        <p class="pull">главный посыл брендам: <span class="it">«хватит — значит хватит»</span></p>
+        <figure class="photo">
+          <img src="img/virgin-active.jpg" alt="Билборд Virgin Active: Control the only system that matters" loading="lazy">
+          <figcaption class="src">Virgin Active, Австралия · фото: Mediaweek</figcaption>
+        </figure>
+        <p>Virgin Active в Австралии в январе вышли с кампанией против «искусственного wellness». её фразы: «отпишись от ожиданий» (unsubscribe from expectation) и «управляй единственной системой, которая важна».</p>
+        <p>австралийский wellness-бренд KIC в июле запустил кампанию «Progress. Not Perfection» — прогресс, а не идеал. в главном ролике высмеивают будильник в 4:30, сок из сельдерея и трекинг всего подряд.</p>
+        <p>BBDO Japan назвал главным настроением 2027 года в Японии «depth living» — жить глубже вместо гонки за эффективностью. с этим согласились 63% из 3 000 опрошенных.</p>
+        <p>и это продолжение прошлого прогноза WGSN про потребителя 2028 года. там один из четырёх главных типов — «восстановители» (the restorers): люди, которые отходят от давления «быть лучше» и возвращают себе спокойствие и баланс в мире, который не выключается.</p>
+        <div class="means">
+          <div><p class="mono">для бизнеса</p><p>меньше «стань лучшей версией себя за 7 дней», больше «тебе уже можно». продавать удовольствие и спокойствие, а не ещё одну задачу в списке.</p></div>
+          <div><p class="mono">для личного бренда</p><p>убрать давление из контента и продаж. не «ты отстаёшь, если не…», а «вот как сделать проще». показывать процесс, а не только идеальный результат.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="trend wrap" id="t5">
+    <div class="col">
+      <div class="trend-head">
+        <div class="trend-no"><b>05</b><small>WGSN score · 71 из 100</small></div>
+        <h2>nocturnal living</h2>
+        <p class="ru">жизнь после заката</p>
+      </div>
+      <div class="text">
+        <p>из-за жары меняются отношения с ночью. шопинг, развлечения, wellness и путешествия всё чаще переезжают на вечер и ночь. WGSN называет это растущей «сумеречной экономикой».</p>
+        <p>Наполи говорит, что они заметили этот тренд ещё в 2024 году. и причин три: жара, эпидемия одиночества и ночь как «третье место» — пространство, где можно встретиться не дома и не на работе.</p>
+        <div class="gallery">
+          <figure><img src="img/paris-night.jpg" alt="Люди в парке ночью" loading="lazy"><figcaption><b>Париж</b>летом часть парков и садов открыта до полуночи<span class="src">фото: nss magazine</span></figcaption></figure>
+          <figure><img src="img/madrid-night.jpg" alt="Мадрид вечером" loading="lazy"><figcaption><b>Мадрид и Барселона</b>ночные прогулки и поздние открытия; в Барселоне двор культурного центра CCCB работает до 10 вечера<span class="src">фото: Euro Weekly News</span></figcaption></figure>
+        </div>
+        <p>в Риме и Милане в августе пробовали продлить часы Колизея, Пантеона и замка Сфорца. а в путешествиях это уже называют noctourism — ночной туризм: звёзды, ночные сафари, прогулки по городу после заката.</p>
+        <div class="nums">
+          <div><b class="p">61%</b><span>людей в поездках выбирают ночные занятия, чтобы не попасть в дневную жару · Booking.com</span></div>
+        </div>
+        <div class="means">
+          <div><p class="mono">для бизнеса</p><p>проверить, когда ваш клиент на самом деле живёт. вечерние открытия, ночные события, поздняя доставка, продукты для вечера и сна.</p></div>
+          <div><p class="mono">для личного бренда</p><p>вечерние эфиры и встречи, офлайн после заката, контент с атмосферой вечера. а маленькие вечерние встречи — ещё и ответ на одиночество.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="trend wrap" id="t6">
+    <div class="col">
+      <div class="trend-head">
+        <div class="trend-no"><b>06</b><small>цвет года</small></div>
+        <h2>luminous blue</h2>
+        <p class="ru">светящийся синий</p>
+      </div>
+      <div class="text">
+        <p>цвет 2027 года по версии WGSN и Coloro — luminous blue, светящийся синий. яркий цвет, который сразу даёт ощущение энергии и обновления.</p>
+        <p>и что интересно, в этом году синий выбрали почти все: у Pantone цвет 2027 — Aqua Splash, у Lyst в итогах года — aqua blue.</p>
+        <div class="swatches">
+          <figure><img src="img/luminous-blue.jpg" alt="Ключевые цвета WGSN весна-лето 2027, первый — Luminous Blue" loading="lazy"><figcaption>WGSN × Coloro: luminous blue и ключевые цвета весны-лета 2027 · фото: FashionUnited</figcaption></figure>
+          <figure><img src="img/pantone-aqua.jpg" alt="Pantone Aqua Splash" loading="lazy"><figcaption>Pantone 2027: Aqua Splash · фото: WWD</figcaption></figure>
+        </div>
+        <p>не обязательно перекрашивать весь бренд. достаточно акцента: обложки, упаковка, детали в кадре.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="black wrap">
+    <div class="col text">
+      <p class="mono">что в итоге</p>
+      <h2>больше <i>ощущений</i>, меньше давления</h2>
+      <p>если сложить все пять трендов, получается одна картина: вещи, которые служат долго, свобода быть разными и право жить в своём ритме, хоть ночью.</p>
+      <p>и за каждым трендом здесь стоит понятная потребность. а значит, это не вспышка на сезон. формула всё та же:</p>
+      <div class="formula"><span>видите тренд</span><em>→</em><span>ищете тенденцию</span><em>→</em><span class="hot">даёте свою реакцию</span></div>
+      <p>а не копию тренда.</p>
+      <p>буду рада обсудить это с вами в комментариях к посту в телеграме.</p>
+      <p>а как превратить тренды в смыслы, контент и рилсы для своего блога, разберём на практикуме «личный бренд и reels» 18–19 декабря.</p>
+      <div class="cta"><a class="btn" href="https://t.me/morgundze_marketing_bot?start=site" target="_blank" rel="noopener">присоединиться</a></div>
+    </div>
+  </section>
+
+  <section class="sources wrap">
+    <div class="col">
+      <p class="mono">источники</p>
+      <ul>
+        <li>WGSN Top Trends 2027 — <a href="https://wwd.com/business-news/business-features/wgsn-op-trends-for-2027-sensory-maximalism-everywear-lead-the-way-1239488841/" target="_blank" rel="noopener">WWD, 15.12.2026</a></li>
+        <li>Laneige, Gisou — их рилсы в Instagram (просмотры на 16.12.2026)</li>
+        <li>Tower 28 × Jell-O — <a href="https://www.newbeauty.com/view/tower-28-jello-lip-collab" target="_blank" rel="noopener">NewBeauty</a> · e.l.f. — <a href="https://www.personalcareinsights.com/news/gourmand-beauty-elf-kayali-cadbury.html" target="_blank" rel="noopener">Personal Care Insights</a> · пекарни — <a href="https://www.glossy.co/pop/get-it-while-its-hot-the-bakeries-snagging-major-beauty-and-fashion-collaborations/" target="_blank" rel="noopener">Glossy</a> · Nudake — <a href="https://www.pap-magazine.com/article/nudake-scented-tea-collection-launch" target="_blank" rel="noopener">PAP</a></li>
+        <li>State of Fashion 2027 — <a href="https://fashionunited.com/news/business/state-of-fashion-2027-slow-growth-ai-driven-competition-and-a-lead-for-us-luxury/2026113076009" target="_blank" rel="noopener">FashionUnited</a> · Lyst, итоги 2026 — <a href="https://fashionunited.com/news/business/how-ai-will-change-fashion-search-in-2027-according-to-lysts-year-in-fashion-report/2026121176253" target="_blank" rel="noopener">FashionUnited</a></li>
+        <li>Pinterest Predicts 2027 — <a href="https://wwd.com/fashion-news/fashion-trends/pinterest-2027-trends-royalberry-moss-boss-pixiedusted-1239476585/" target="_blank" rel="noopener">WWD</a> · Google, итоги поиска 2026 — <a href="https://trends.withgoogle.com/year-in-search/2026/" target="_blank" rel="noopener">Google</a></li>
+        <li>Virgin Active — <a href="https://www.mediaweek.com.au/agency-news/virgin-active-australia-launches-anti-artificial-wellness-campaign-via-montoya" target="_blank" rel="noopener">Mediaweek</a> · KIC — <a href="https://www.bandt.com.au/kic-launches-progress-not-perfection-campaign-targeting-optimisation-culture/" target="_blank" rel="noopener">B&amp;T</a> · BBDO Japan — <a href="https://lbbonline.com/news/depth-living-2027-bbdo-japan-consumer-trend-report" target="_blank" rel="noopener">LBB</a></li>
+        <li>ночные города — <a href="https://www.nssmag.com/en/lifestyle/46855/will-the-heat-make-us-live-at-night" target="_blank" rel="noopener">nss magazine</a> · noctourism, 61% — <a href="https://www.nationalgeographic.com/travel/article/how-travel-will-look-in-2026-biggest-travel-trends" target="_blank" rel="noopener">National Geographic</a></li>
+        <li>Luminous Blue — <a href="https://fashionunited.in/news/fashion/wgsn-and-coloro-name-luminous-blue-colour-of-the-year-2027/2025042949602" target="_blank" rel="noopener">FashionUnited</a> · Aqua Splash — <a href="https://www.pantone.com/na/en-us/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash" target="_blank" rel="noopener">Pantone</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><div class="col"><p>Надежда Моргун · @morgundze · канал N. Morgun — t.me/lifemorgun</p></div></footer>
+</body>
+</html>
